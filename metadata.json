@@ -1,0 +1,5 @@
+{
+  "name": "Hospital Management System",
+  "description": "A React frontend for a Hospital Management System with role-based dashboards.",
+  "requestFramePermissions": []
+}
